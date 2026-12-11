@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>选手统计</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./stats.css">
+</head>
+<body data-page="players">
+<header class="masthead">
+  <div class="brand"><h1>选手统计</h1><p>八席 DQN · 本地归档</p></div>
+  <nav class="stats-nav" aria-label="统计页面"><a class="nav-link" href="./stats.html" aria-current="page">选手统计</a><a class="nav-link" href="./rankings.html">大数据统计</a><a class="nav-link" href="./matches.html">战绩查看器</a><a class="nav-link" href="./">返回模拟器</a></nav>
+</header>
+<main class="stats-main">
+  <section class="panel stats-controls" aria-label="筛选">
+    <label>补丁 <select id="patch"></select></label>
+    <label>模型 <select id="model"></select></label>
+    <label>训练批次 <select id="run"></select></label>
+    <button id="refresh" type="button">刷新数据</button>
+    <p id="stats-status" role="status">正在读取本地归档…</p>
+  </section>
+  <section id="metrics" class="metrics" aria-label="总览"></section>
+  <div class="stats-overview">
+    <section class="panel"><h2>选手战绩</h2><div class="table-scroll"><table>
+      <thead><tr><th>选手</th><th>平均名次</th><th>吃鸡率</th><th>前四率</th></tr></thead>
+      <tbody id="seat-stats"></tbody>
+    </table></div>
+    <p id="player-trend" class="muted" aria-live="polite"></p>
+    <div id="player-detail" hidden>
+      <h3>常用阵容</h3>
+      <div id="player-lineups" class="table-scroll"></div>
+      <h3>逐局名次</h3>
+      <div class="table-scroll player-games"><table aria-label="逐局名次">
+        <thead><tr><th>批内局次</th><th>对局种子</th><th>名次</th><th>近 10 局均名次</th></tr></thead>
+        <tbody id="player-games"></tbody>
+      </table></div>
+    </div></section>
+    <section class="panel"><h2>各阶段败方平均扣血</h2><p class="muted">只统计败方结算</p><div id="damage-chart" class="damage-chart"></div></section>
+  </div>
+</main>
+<script type="module" src="./stats.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+demo/self-play-data/
+communitydragon/s19/raw-16.24/
+communitydragon/s19/riot-ddragon-16.24.1/
+communitydragon/s19/tft-client-19.1.0/
+communitydragon/s19/*-manifest.tsv
+communitydragon/s19/*.log
+communitydragon/s19/client-missing.txt

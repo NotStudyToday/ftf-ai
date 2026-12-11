@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大数据统计</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./stats.css">
+</head>
+<body data-page="rankings">
+<header class="masthead">
+  <div class="brand"><h1>大数据统计</h1><p>八席 DQN · 本地归档</p></div>
+  <nav class="stats-nav" aria-label="统计页面"><a class="nav-link" href="./stats.html">选手统计</a><a class="nav-link" href="./rankings.html" aria-current="page">大数据统计</a><a class="nav-link" href="./matches.html">战绩查看器</a><a class="nav-link" href="./">返回模拟器</a></nav>
+</header>
+<main class="stats-main">
+  <section class="panel stats-controls" aria-label="筛选">
+    <label>补丁 <select id="patch"></select></label>
+    <label>模型 <select id="model"></select></label>
+    <label>训练批次 <select id="run"></select></label>
+    <button id="refresh" type="button">刷新数据</button>
+    <p id="stats-status" role="status">正在读取本地归档…</p>
+  </section>
+  <section class="panel rankings" aria-labelledby="rank-title">
+    <div class="section-head">
+      <h2 id="rank-title">出场与名次</h2>
+      <div class="detail-controls">
+        <label>榜单 <select id="rank-view"><option value="trait">阵容榜 · 按主羁绊</option><option value="lineup">阵容榜 · 按完整阵容</option><option value="unit">棋子榜</option><option value="activeTrait">羁绊榜</option><option value="item">装备榜</option></select></label>
+        <label>排序 <select id="rank-sort"><option value="count">登场次数</option><option value="placement">平均名次</option><option value="top4">前四率</option><option value="first">吃鸡率</option></select></label>
+        <label>搜索 <input id="rank-search" type="search" placeholder="搜索名称"></label>
+      </div>
+    </div>
+    <p id="weight-status" class="muted" role="status"></p>
+    <p id="rank-status" class="muted" role="status"></p>
+    <div class="table-scroll ranking-scroll">
+      <table>
+        <thead><tr><th id="rank-name">阵容</th><th>登场次数</th><th>登场率</th><th>平均名次</th><th>前四率</th><th>吃鸡率</th><th id="rank-extra">代表阵容</th><th id="rank-weight" hidden>强度权重</th></tr></thead>
+        <tbody id="rank-rows"></tbody>
+      </table>
+    </div>
+    <button id="rank-more" type="button" hidden>显示更多</button>
+  </section>
+</main>
+<script type="module" src="./stats.mjs"></script>
+</body>
+</html>

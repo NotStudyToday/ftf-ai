@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S19 云顶经营模拟</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="brand"><h1>云顶经营模拟</h1><p>S19 · Prismatic Tour</p></div>
+  <section class="round-controls" aria-label="回合控制">
+    <div class="round-indicator"><span id="stage">读取本地数据</span><strong id="round">—</strong></div>
+    <p id="round-description"></p>
+    <button id="next" class="primary" disabled>结算本回合</button>
+    <button id="auto" disabled>自动对局</button>
+  </section>
+  <form id="reset">
+    <label>对局模式 <select id="mode"><option value="manual">手动操作</option><option value="script">规则 AI</option><option value="dqn">单席 DQN</option><option value="dqn8">八席 DQN</option></select></label>
+    <label>随机种子 <input id="seed" type="number" min="0" max="4294967295" value="1901" required></label>
+    <button>开新局</button>
+    <a class="nav-link" href="./stats.html">选手统计</a>
+    <a class="nav-link" href="./rankings.html">大数据统计</a>
+    <a class="nav-link" href="./matches.html">战绩查看器</a>
+  </form>
+</header>
+<main class="layout">
+  <aside class="traits-sidebar">
+    <section class="panel"><h2>已激活羁绊</h2><div id="traits"></div></section>
+  </aside>
+  <aside class="sidebar players-sidebar">
+    <section class="panel"><h2>八人大厅</h2><div id="lobby"></div></section>
+    <details class="panel"><summary>最近结算与操作</summary><div id="log" class="log"></div></details>
+    <section class="panel training">
+      <div class="section-head"><h2>DQN 训练</h2><button id="train" disabled>训练 5 局</button></div>
+      <p id="training">选择「八席 DQN」可训练八席自博弈。其他模式支持单席 DQN 对规则策略。</p>
+    </section>
+  </aside>
+  <div class="workspace">
+    <section class="arena" aria-labelledby="seat-title">
+      <div class="section-head arena-head">
+        <div><h2 id="seat-title">席位</h2><div id="stats"></div></div>
+        <div class="capacity"><span>上阵</span> <strong id="capacity"></strong></div>
+      </div>
+      <div id="board" class="hex-board" aria-label="棋盘"></div>
+      <div class="bench">
+        <div class="section-head"><h3>备战席</h3><span id="bench-capacity"></span></div>
+        <div id="bench" aria-label="备战席"></div>
+        <div class="component-storage"><h3>装备栏</h3><div id="components"></div></div>
+      </div>
+    </section>
+    <section class="shop-dock" aria-labelledby="shop-title">
+      <p id="status" role="status"></p>
+      <div class="shop-toolbar">
+        <div class="shop-progress"><h2 id="shop-title">商店</h2><strong id="shop-level"></strong><span id="shop-xp"></span></div>
+        <div id="odds" aria-label="商店费用概率"></div>
+        <div class="shop-wallet"><span>金币 <strong id="shop-gold"></strong></span><span id="streak"></span></div>
+        <button id="lock">锁定商店</button>
+      </div>
+      <div class="shop-body">
+        <div class="shop-controls"><button id="xp">买经验 <span>4 金</span></button><button id="roll">刷新 <span>2 金</span></button></div>
+        <div id="shop" class="shop"></div>
+      </div>
+    </section>
+  </div>
+</main>
+<script type="module" src="./app.mjs"></script>
+</body>
+</html>

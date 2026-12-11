@@ -1,0 +1,3303 @@
+{
+  "set": 19,
+  "patch": "19.1",
+  "riotDataDragon": "16.24.1",
+  "source": "https://www.hexandroll.com/en/champions/set-19/",
+  "champions": {
+    "DA_19_Ahri": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/ahri/",
+      "stars": [
+        {
+          "hp": 850,
+          "ad": 30,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 30
+        },
+        {
+          "hp": 1530,
+          "ad": 45,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 30
+        },
+        {
+          "hp": 2754,
+          "ad": 68,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 30
+        }
+      ]
+    },
+    "DA_AkaliKDA19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/akali-kda/",
+      "stars": [
+        {
+          "hp": 1200,
+          "ad": 60,
+          "attackSpeed": 0.85,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 45
+        },
+        {
+          "hp": 2160,
+          "ad": 90,
+          "attackSpeed": 0.85,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 45
+        },
+        {
+          "hp": 3888,
+          "ad": 135,
+          "attackSpeed": 0.85,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 45
+        }
+      ]
+    },
+    "DA_Akali_TrueDamage19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/akali-true-damage/",
+      "stars": [
+        {
+          "hp": 1200,
+          "ad": 50,
+          "attackSpeed": 0.9,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 50
+        },
+        {
+          "hp": 2160,
+          "ad": 75,
+          "attackSpeed": 0.9,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 50
+        },
+        {
+          "hp": 3888,
+          "ad": 113,
+          "attackSpeed": 0.9,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 50
+        }
+      ]
+    },
+    "DA_Alistar19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/alistar/",
+      "stars": [
+        {
+          "hp": 1400,
+          "ad": 60,
+          "attackSpeed": 0.65,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 70,
+          "mana": 155
+        },
+        {
+          "hp": 2520,
+          "ad": 90,
+          "attackSpeed": 0.65,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 70,
+          "mana": 155
+        },
+        {
+          "hp": 4536,
+          "ad": 135,
+          "attackSpeed": 0.65,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 70,
+          "mana": 155
+        }
+      ]
+    },
+    "DA_Alune19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/alune/",
+      "stars": [
+        {
+          "hp": 800,
+          "ad": 30,
+          "attackSpeed": 0.75,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 20,
+          "mana": 65
+        },
+        {
+          "hp": 1440,
+          "ad": 45,
+          "attackSpeed": 0.75,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 20,
+          "mana": 65
+        },
+        {
+          "hp": 2592,
+          "ad": 68,
+          "attackSpeed": 0.75,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 20,
+          "mana": 65
+        }
+      ]
+    },
+    "DA_Amumu19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/amumu/",
+      "stars": [
+        {
+          "hp": 1200,
+          "ad": 50,
+          "attackSpeed": 0.65,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 60,
+          "mana": 120
+        },
+        {
+          "hp": 2160,
+          "ad": 75,
+          "attackSpeed": 0.65,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 60,
+          "mana": 120
+        },
+        {
+          "hp": 3888,
+          "ad": 113,
+          "attackSpeed": 0.65,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 60,
+          "mana": 120
+        }
+      ]
+    },
+    "DA_Annie19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/annie/",
+      "stars": [
+        {
+          "hp": 900,
+          "ad": 50,
+          "attackSpeed": 0.6,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": 20,
+          "mana": 80
+        },
+        {
+          "hp": 1620,
+          "ad": 75,
+          "attackSpeed": 0.6,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": 20,
+          "mana": 80
+        },
+        {
+          "hp": 2916,
+          "ad": 113,
+          "attackSpeed": 0.6,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": 20,
+          "mana": 80
+        }
+      ]
+    },
+    "DA_Aphelios19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/aphelios/",
+      "stars": [
+        {
+          "hp": 900,
+          "ad": 60,
+          "attackSpeed": 0.8,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 5,
+          "startingMana": 40,
+          "mana": 180
+        },
+        {
+          "hp": 1620,
+          "ad": 90,
+          "attackSpeed": 0.8,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 5,
+          "startingMana": 40,
+          "mana": 180
+        },
+        {
+          "hp": 2916,
+          "ad": 135,
+          "attackSpeed": 0.8,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 5,
+          "startingMana": 40,
+          "mana": 180
+        }
+      ]
+    },
+    "DA_Ashe19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/ashe/",
+      "stars": [
+        {
+          "hp": 550,
+          "ad": 50,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 5,
+          "startingMana": 20,
+          "mana": 60
+        },
+        {
+          "hp": 990,
+          "ad": 75,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 5,
+          "startingMana": 20,
+          "mana": 60
+        },
+        {
+          "hp": 1782,
+          "ad": 113,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 5,
+          "startingMana": 20,
+          "mana": 60
+        }
+      ]
+    },
+    "DA_Aurora19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/aurora/",
+      "stars": [
+        {
+          "hp": 850,
+          "ad": 35,
+          "attackSpeed": 0.75,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 60
+        },
+        {
+          "hp": 1530,
+          "ad": 53,
+          "attackSpeed": 0.75,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 60
+        },
+        {
+          "hp": 2754,
+          "ad": 79,
+          "attackSpeed": 0.75,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 60
+        }
+      ]
+    },
+    "DA_Bard19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/bard/",
+      "stars": [
+        {
+          "hp": 650,
+          "ad": 30,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 4,
+          "startingMana": 20,
+          "mana": 80
+        },
+        {
+          "hp": 1170,
+          "ad": 45,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 4,
+          "startingMana": 20,
+          "mana": 80
+        },
+        {
+          "hp": 2106,
+          "ad": 68,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 4,
+          "startingMana": 20,
+          "mana": 80
+        }
+      ]
+    },
+    "DA_BaronNashor19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/baron-nashor/",
+      "stars": [
+        {
+          "hp": 2500,
+          "ad": 140,
+          "attackSpeed": 0.55,
+          "armor": 80,
+          "magicResist": 80,
+          "range": 2,
+          "startingMana": 80,
+          "mana": 120
+        },
+        {
+          "hp": 4500,
+          "ad": 210,
+          "attackSpeed": 0.55,
+          "armor": 80,
+          "magicResist": 80,
+          "range": 2,
+          "startingMana": 80,
+          "mana": 120
+        },
+        {
+          "hp": 8100,
+          "ad": 315,
+          "attackSpeed": 0.55,
+          "armor": 80,
+          "magicResist": 80,
+          "range": 2,
+          "startingMana": 80,
+          "mana": 120
+        }
+      ]
+    },
+    "DA_Braum19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/braum/",
+      "stars": [
+        {
+          "hp": 1100,
+          "ad": 55,
+          "attackSpeed": 0.6,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 75,
+          "mana": 135
+        },
+        {
+          "hp": 1980,
+          "ad": 83,
+          "attackSpeed": 0.6,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 75,
+          "mana": 135
+        },
+        {
+          "hp": 3564,
+          "ad": 124,
+          "attackSpeed": 0.6,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 75,
+          "mana": 135
+        }
+      ]
+    },
+    "DA_Briar19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/briar/",
+      "stars": [
+        {
+          "hp": 850,
+          "ad": 50,
+          "attackSpeed": 0.8,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 30
+        },
+        {
+          "hp": 1530,
+          "ad": 75,
+          "attackSpeed": 0.8,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 30
+        },
+        {
+          "hp": 2754,
+          "ad": 113,
+          "attackSpeed": 0.8,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 30
+        }
+      ]
+    },
+    "DA_Camille19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/camille/",
+      "stars": [
+        {
+          "hp": 750,
+          "ad": 45,
+          "attackSpeed": 0.8,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 1350,
+          "ad": 68,
+          "attackSpeed": 0.8,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 2430,
+          "ad": 101,
+          "attackSpeed": 0.8,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 40
+        }
+      ]
+    },
+    "DA_DrMundo19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/dr-mundo/",
+      "stars": [
+        {
+          "hp": 1300,
+          "ad": 80,
+          "attackSpeed": 0.6,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 20,
+          "mana": 80
+        },
+        {
+          "hp": 2340,
+          "ad": 120,
+          "attackSpeed": 0.6,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 20,
+          "mana": 80
+        },
+        {
+          "hp": 4212,
+          "ad": 180,
+          "attackSpeed": 0.6,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 20,
+          "mana": 80
+        }
+      ]
+    },
+    "DA_Draven19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/draven/",
+      "stars": [
+        {
+          "hp": 650,
+          "ad": 45,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 60
+        },
+        {
+          "hp": 1170,
+          "ad": 68,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 60
+        },
+        {
+          "hp": 2106,
+          "ad": 101,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 60
+        }
+      ]
+    },
+    "DA_Ekko19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/ekko/",
+      "stars": [
+        {
+          "hp": 1100,
+          "ad": 50,
+          "attackSpeed": 0.65,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 30,
+          "mana": 120
+        },
+        {
+          "hp": 1980,
+          "ad": 75,
+          "attackSpeed": 0.65,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 30,
+          "mana": 120
+        },
+        {
+          "hp": 3564,
+          "ad": 113,
+          "attackSpeed": 0.65,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 30,
+          "mana": 120
+        }
+      ]
+    },
+    "DA_Elise19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/elise/",
+      "stars": [
+        {
+          "hp": 700,
+          "ad": 50,
+          "attackSpeed": 0.6,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": 60,
+          "mana": 120
+        },
+        {
+          "hp": 1260,
+          "ad": 75,
+          "attackSpeed": 0.6,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": 60,
+          "mana": 120
+        },
+        {
+          "hp": 2268,
+          "ad": 113,
+          "attackSpeed": 0.6,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": 60,
+          "mana": 120
+        }
+      ]
+    },
+    "DA_Evelynn19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/evelynn/",
+      "stars": [
+        {
+          "hp": 850,
+          "ad": 30,
+          "attackSpeed": 0.8,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 1530,
+          "ad": 45,
+          "attackSpeed": 0.8,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 2754,
+          "ad": 68,
+          "attackSpeed": 0.8,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 40
+        }
+      ]
+    },
+    "DA_Ezreal19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/ezreal/",
+      "stars": [
+        {
+          "hp": 550,
+          "ad": 40,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 35
+        },
+        {
+          "hp": 990,
+          "ad": 60,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 35
+        },
+        {
+          "hp": 1782,
+          "ad": 90,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 35
+        }
+      ]
+    },
+    "DA_Galio19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/galio/",
+      "stars": [
+        {
+          "hp": 1100,
+          "ad": 50,
+          "attackSpeed": 0.65,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 50,
+          "mana": 120
+        },
+        {
+          "hp": 1980,
+          "ad": 75,
+          "attackSpeed": 0.65,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 50,
+          "mana": 120
+        },
+        {
+          "hp": 3564,
+          "ad": 113,
+          "attackSpeed": 0.65,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 50,
+          "mana": 120
+        }
+      ]
+    },
+    "DA_Garen19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/garen/",
+      "stars": [
+        {
+          "hp": 1300,
+          "ad": 60,
+          "attackSpeed": 0.65,
+          "armor": 70,
+          "magicResist": 70,
+          "range": 1,
+          "startingMana": 30,
+          "mana": 100
+        },
+        {
+          "hp": 2340,
+          "ad": 90,
+          "attackSpeed": 0.65,
+          "armor": 70,
+          "magicResist": 70,
+          "range": 1,
+          "startingMana": 30,
+          "mana": 100
+        },
+        {
+          "hp": 4212,
+          "ad": 135,
+          "attackSpeed": 0.65,
+          "armor": 70,
+          "magicResist": 70,
+          "range": 1,
+          "startingMana": 30,
+          "mana": 100
+        }
+      ]
+    },
+    "DA_Gnar19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/gnar/",
+      "stars": [
+        {
+          "hp": 500,
+          "ad": 40,
+          "attackSpeed": 0.7,
+          "armor": 25,
+          "magicResist": 25,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 3
+        },
+        {
+          "hp": 900,
+          "ad": 60,
+          "attackSpeed": 0.7,
+          "armor": 25,
+          "magicResist": 25,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 3
+        },
+        {
+          "hp": 1620,
+          "ad": 90,
+          "attackSpeed": 0.7,
+          "armor": 25,
+          "magicResist": 25,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 3
+        }
+      ]
+    },
+    "DA_Gragas19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/gragas/",
+      "stars": [
+        {
+          "hp": 950,
+          "ad": 50,
+          "attackSpeed": 0.55,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": 30,
+          "mana": 80
+        },
+        {
+          "hp": 1710,
+          "ad": 75,
+          "attackSpeed": 0.55,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": 30,
+          "mana": 80
+        },
+        {
+          "hp": 3078,
+          "ad": 113,
+          "attackSpeed": 0.55,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": 30,
+          "mana": 80
+        }
+      ]
+    },
+    "DA_Graves19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/graves/",
+      "stars": [
+        {
+          "hp": 1100,
+          "ad": 85,
+          "attackSpeed": 0.6,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 2,
+          "startingMana": 0,
+          "mana": 30
+        },
+        {
+          "hp": 1980,
+          "ad": 128,
+          "attackSpeed": 0.6,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 2,
+          "startingMana": 0,
+          "mana": 30
+        },
+        {
+          "hp": 3564,
+          "ad": 191,
+          "attackSpeed": 0.6,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 2,
+          "startingMana": 0,
+          "mana": 30
+        }
+      ]
+    },
+    "DA_Gwen19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/gwen/",
+      "stars": [
+        {
+          "hp": 1200,
+          "ad": 10,
+          "attackSpeed": 0.8,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 2,
+          "startingMana": 0,
+          "mana": 100
+        },
+        {
+          "hp": 2160,
+          "ad": 15,
+          "attackSpeed": 0.8,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 2,
+          "startingMana": 0,
+          "mana": 100
+        },
+        {
+          "hp": 3888,
+          "ad": 23,
+          "attackSpeed": 0.8,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 2,
+          "startingMana": 0,
+          "mana": 100
+        }
+      ]
+    },
+    "DA_Illaoi19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/illaoi/",
+      "stars": [
+        {
+          "hp": 950,
+          "ad": 50,
+          "attackSpeed": 0.65,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": 30,
+          "mana": 90
+        },
+        {
+          "hp": 1710,
+          "ad": 75,
+          "attackSpeed": 0.65,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": 30,
+          "mana": 90
+        },
+        {
+          "hp": 3078,
+          "ad": 113,
+          "attackSpeed": 0.65,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": 30,
+          "mana": 90
+        }
+      ]
+    },
+    "DA_Janna19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/janna/",
+      "stars": [
+        {
+          "hp": 900,
+          "ad": 35,
+          "attackSpeed": 0.85,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 45
+        },
+        {
+          "hp": 1620,
+          "ad": 53,
+          "attackSpeed": 0.85,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 45
+        },
+        {
+          "hp": 2916,
+          "ad": 79,
+          "attackSpeed": 0.85,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 45
+        }
+      ]
+    },
+    "DA_Jax19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/jax/",
+      "stars": [
+        {
+          "hp": 750,
+          "ad": 15,
+          "attackSpeed": 0.75,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 30
+        },
+        {
+          "hp": 1350,
+          "ad": 23,
+          "attackSpeed": 0.75,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 30
+        },
+        {
+          "hp": 2430,
+          "ad": 34,
+          "attackSpeed": 0.75,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 30
+        }
+      ]
+    },
+    "DA_Jhin19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/jhin/",
+      "stars": [
+        {
+          "hp": 804,
+          "ad": 30,
+          "attackSpeed": 0.84,
+          "armor": 44,
+          "magicResist": 44,
+          "range": 5,
+          "startingMana": 4,
+          "mana": 4
+        },
+        {
+          "hp": 1447,
+          "ad": 45,
+          "attackSpeed": 0.84,
+          "armor": 44,
+          "magicResist": 44,
+          "range": 5,
+          "startingMana": 4,
+          "mana": 4
+        },
+        {
+          "hp": 2605,
+          "ad": 68,
+          "attackSpeed": 0.84,
+          "armor": 44,
+          "magicResist": 44,
+          "range": 5,
+          "startingMana": 4,
+          "mana": 4
+        }
+      ]
+    },
+    "DA_Jinx19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/jinx/",
+      "stars": [
+        {
+          "hp": 850,
+          "ad": 55,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 30,
+          "mana": 90
+        },
+        {
+          "hp": 1530,
+          "ad": 83,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 30,
+          "mana": 90
+        },
+        {
+          "hp": 2754,
+          "ad": 124,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 30,
+          "mana": 90
+        }
+      ]
+    },
+    "DA_KSante19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/ksante/",
+      "stars": [
+        {
+          "hp": 1100,
+          "ad": 50,
+          "attackSpeed": 0.65,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 70,
+          "mana": 140
+        },
+        {
+          "hp": 1980,
+          "ad": 75,
+          "attackSpeed": 0.65,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 70,
+          "mana": 140
+        },
+        {
+          "hp": 3564,
+          "ad": 113,
+          "attackSpeed": 0.65,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 70,
+          "mana": 140
+        }
+      ]
+    },
+    "DA_Kaisa19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/kaisa/",
+      "stars": [
+        {
+          "hp": 650,
+          "ad": 30,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 5,
+          "startingMana": 0,
+          "mana": 30
+        },
+        {
+          "hp": 1170,
+          "ad": 45,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 5,
+          "startingMana": 0,
+          "mana": 30
+        },
+        {
+          "hp": 2106,
+          "ad": 68,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 5,
+          "startingMana": 0,
+          "mana": 30
+        }
+      ]
+    },
+    "DA_Karthus19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/karthus/",
+      "stars": [
+        {
+          "hp": 550,
+          "ad": 30,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 10,
+          "mana": 50
+        },
+        {
+          "hp": 990,
+          "ad": 45,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 10,
+          "mana": 50
+        },
+        {
+          "hp": 1782,
+          "ad": 68,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 10,
+          "mana": 50
+        }
+      ]
+    },
+    "DA_Katarina19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/katarina/",
+      "stars": [
+        {
+          "hp": 650,
+          "ad": 30,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 1170,
+          "ad": 45,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 2106,
+          "ad": 68,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 40
+        }
+      ]
+    },
+    "DA_Kayle19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/kayle/",
+      "stars": [
+        {
+          "hp": 850,
+          "ad": 10,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 50
+        },
+        {
+          "hp": 1530,
+          "ad": 15,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 50
+        },
+        {
+          "hp": 2754,
+          "ad": 23,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 50
+        }
+      ]
+    },
+    "DA_Kayn19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/kayn/",
+      "stars": [
+        {
+          "hp": 650,
+          "ad": 42,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 30
+        },
+        {
+          "hp": 1170,
+          "ad": 63,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 30
+        },
+        {
+          "hp": 2106,
+          "ad": 95,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 30
+        }
+      ]
+    },
+    "DA_Kennen19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/kennen/",
+      "stars": [
+        {
+          "hp": 700,
+          "ad": 45,
+          "attackSpeed": 0.65,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": null,
+          "mana": null
+        },
+        {
+          "hp": 1260,
+          "ad": 68,
+          "attackSpeed": 0.65,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": null,
+          "mana": null
+        },
+        {
+          "hp": 2268,
+          "ad": 101,
+          "attackSpeed": 0.65,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": null,
+          "mana": null
+        }
+      ]
+    },
+    "DA_Kobuko19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/kobuko/",
+      "stars": [
+        {
+          "hp": 700,
+          "ad": 65,
+          "attackSpeed": 0.6,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 90
+        },
+        {
+          "hp": 1260,
+          "ad": 98,
+          "attackSpeed": 0.6,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 90
+        },
+        {
+          "hp": 2268,
+          "ad": 146,
+          "attackSpeed": 0.6,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 90
+        }
+      ]
+    },
+    "DA_LeeSin19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/lee-sin/",
+      "stars": [
+        {
+          "hp": 1200,
+          "ad": 60,
+          "attackSpeed": 0.85,
+          "armor": 70,
+          "magicResist": 70,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 50
+        },
+        {
+          "hp": 2160,
+          "ad": 90,
+          "attackSpeed": 0.85,
+          "armor": 70,
+          "magicResist": 70,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 50
+        },
+        {
+          "hp": 3888,
+          "ad": 135,
+          "attackSpeed": 0.85,
+          "armor": 70,
+          "magicResist": 70,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 50
+        }
+      ]
+    },
+    "DA_Leona19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/leona/",
+      "stars": [
+        {
+          "hp": 1300,
+          "ad": 60,
+          "attackSpeed": 0.65,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 60,
+          "mana": 115
+        },
+        {
+          "hp": 2340,
+          "ad": 90,
+          "attackSpeed": 0.65,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 60,
+          "mana": 115
+        },
+        {
+          "hp": 4212,
+          "ad": 135,
+          "attackSpeed": 0.65,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 60,
+          "mana": 115
+        }
+      ]
+    },
+    "DA_Lillia19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/lillia/",
+      "stars": [
+        {
+          "hp": 700,
+          "ad": 45,
+          "attackSpeed": 0.6,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 100
+        },
+        {
+          "hp": 1260,
+          "ad": 68,
+          "attackSpeed": 0.6,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 100
+        },
+        {
+          "hp": 2268,
+          "ad": 101,
+          "attackSpeed": 0.6,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 100
+        }
+      ]
+    },
+    "DA_Locke19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/locke/",
+      "stars": [
+        {
+          "hp": 1000,
+          "ad": 10,
+          "attackSpeed": 0.85,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 25
+        },
+        {
+          "hp": 1800,
+          "ad": 15,
+          "attackSpeed": 0.85,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 25
+        },
+        {
+          "hp": 3240,
+          "ad": 23,
+          "attackSpeed": 0.85,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 25
+        }
+      ],
+      "healthSource": "https://tftalphasim.com/en/database"
+    },
+    "DA_Lucian19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/lucian/",
+      "stars": [
+        {
+          "hp": 550,
+          "ad": 30,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 20
+        },
+        {
+          "hp": 990,
+          "ad": 45,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 20
+        },
+        {
+          "hp": 1782,
+          "ad": 68,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 20
+        }
+      ]
+    },
+    "DA_Lulu19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/lulu/",
+      "stars": [
+        {
+          "hp": 550,
+          "ad": 35,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 990,
+          "ad": 53,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 1782,
+          "ad": 79,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 40
+        }
+      ]
+    },
+    "DA_Lux19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/lux/",
+      "stars": [
+        {
+          "hp": 550,
+          "ad": 30,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 990,
+          "ad": 45,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 1782,
+          "ad": 68,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 40
+        }
+      ]
+    },
+    "DA_Malzahar19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/malzahar/",
+      "stars": [
+        {
+          "hp": 800,
+          "ad": 35,
+          "attackSpeed": 0.8,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 55
+        },
+        {
+          "hp": 1440,
+          "ad": 53,
+          "attackSpeed": 0.8,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 55
+        },
+        {
+          "hp": 2592,
+          "ad": 79,
+          "attackSpeed": 0.8,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 55
+        }
+      ]
+    },
+    "DA_Mel19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/mel/",
+      "stars": [
+        {
+          "hp": 850,
+          "ad": 30,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 1530,
+          "ad": 45,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 2754,
+          "ad": 68,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 40
+        }
+      ]
+    },
+    "DA_MissFortune19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/miss-fortune/",
+      "stars": [
+        {
+          "hp": 900,
+          "ad": 85,
+          "attackSpeed": 0.85,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 50
+        },
+        {
+          "hp": 1620,
+          "ad": 128,
+          "attackSpeed": 0.85,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 50
+        },
+        {
+          "hp": 2916,
+          "ad": 191,
+          "attackSpeed": 0.85,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 50
+        }
+      ]
+    },
+    "DA_Mordekaiser19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/mordekaiser/",
+      "stars": [
+        {
+          "hp": 1200,
+          "ad": 75,
+          "attackSpeed": 0.5,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 60
+        },
+        {
+          "hp": 2160,
+          "ad": 113,
+          "attackSpeed": 0.5,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 60
+        },
+        {
+          "hp": 3888,
+          "ad": 169,
+          "attackSpeed": 0.5,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 60
+        }
+      ]
+    },
+    "DA_Nasus19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/nasus/",
+      "stars": [
+        {
+          "hp": 950,
+          "ad": 50,
+          "attackSpeed": 0.6,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": 25,
+          "mana": 75
+        },
+        {
+          "hp": 1710,
+          "ad": 75,
+          "attackSpeed": 0.6,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": 25,
+          "mana": 75
+        },
+        {
+          "hp": 3078,
+          "ad": 113,
+          "attackSpeed": 0.6,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 1,
+          "startingMana": 25,
+          "mana": 75
+        }
+      ]
+    },
+    "DA_Neeko19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/neeko/",
+      "stars": [
+        {
+          "hp": 500,
+          "ad": 30,
+          "attackSpeed": 0.7,
+          "armor": 25,
+          "magicResist": 25,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 900,
+          "ad": 45,
+          "attackSpeed": 0.7,
+          "armor": 25,
+          "magicResist": 25,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 1620,
+          "ad": 68,
+          "attackSpeed": 0.7,
+          "armor": 25,
+          "magicResist": 25,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 40
+        }
+      ]
+    },
+    "DA_Nidalee19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/nidalee/",
+      "stars": [
+        {
+          "hp": 1200,
+          "ad": 50,
+          "attackSpeed": 0.8,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 6,
+          "startingMana": 20,
+          "mana": 45
+        },
+        {
+          "hp": 2160,
+          "ad": 75,
+          "attackSpeed": 0.8,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 6,
+          "startingMana": 20,
+          "mana": 45
+        },
+        {
+          "hp": 3888,
+          "ad": 113,
+          "attackSpeed": 0.8,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 6,
+          "startingMana": 20,
+          "mana": 45
+        }
+      ]
+    },
+    "DA_Nunu19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/nunu-willump/",
+      "stars": [
+        {
+          "hp": 1200,
+          "ad": 15,
+          "attackSpeed": 0.5,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 20,
+          "mana": 75
+        },
+        {
+          "hp": 2160,
+          "ad": 23,
+          "attackSpeed": 0.5,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 20,
+          "mana": 75
+        },
+        {
+          "hp": 3888,
+          "ad": 34,
+          "attackSpeed": 0.5,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 20,
+          "mana": 75
+        }
+      ]
+    },
+    "DA_Olaf19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/olaf/",
+      "stars": [
+        {
+          "hp": 650,
+          "ad": 60,
+          "attackSpeed": 0.6,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": null,
+          "mana": null
+        },
+        {
+          "hp": 1170,
+          "ad": 90,
+          "attackSpeed": 0.6,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": null,
+          "mana": null
+        },
+        {
+          "hp": 2106,
+          "ad": 135,
+          "attackSpeed": 0.6,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": null,
+          "mana": null
+        }
+      ]
+    },
+    "DA_Pyke19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/pyke/",
+      "stars": [
+        {
+          "hp": 1200,
+          "ad": 70,
+          "attackSpeed": 0.85,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 30
+        },
+        {
+          "hp": 2160,
+          "ad": 105,
+          "attackSpeed": 0.85,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 30
+        },
+        {
+          "hp": 3888,
+          "ad": 158,
+          "attackSpeed": 0.85,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 30
+        }
+      ]
+    },
+    "DA_Qiyana19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/qiyana/",
+      "stars": [
+        {
+          "hp": 750,
+          "ad": 45,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 1350,
+          "ad": 68,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 2430,
+          "ad": 101,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 40
+        }
+      ]
+    },
+    "DA_Rakan19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/rakan/",
+      "stars": [
+        {
+          "hp": 1450,
+          "ad": 65,
+          "attackSpeed": 0.9,
+          "armor": 80,
+          "magicResist": 80,
+          "range": 2,
+          "startingMana": 0,
+          "mana": 55
+        },
+        {
+          "hp": 2610,
+          "ad": 98,
+          "attackSpeed": 0.9,
+          "armor": 80,
+          "magicResist": 80,
+          "range": 2,
+          "startingMana": 0,
+          "mana": 55
+        },
+        {
+          "hp": 4698,
+          "ad": 146,
+          "attackSpeed": 0.9,
+          "armor": 80,
+          "magicResist": 80,
+          "range": 2,
+          "startingMana": 0,
+          "mana": 55
+        }
+      ]
+    },
+    "DA_Rell19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/rell/",
+      "stars": [
+        {
+          "hp": 1400,
+          "ad": 50,
+          "attackSpeed": 0.7,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 100
+        },
+        {
+          "hp": 2520,
+          "ad": 75,
+          "attackSpeed": 0.7,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 100
+        },
+        {
+          "hp": 4536,
+          "ad": 113,
+          "attackSpeed": 0.7,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 100
+        }
+      ]
+    },
+    "DA_RenataGlasc19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/renata-glasc/",
+      "stars": [
+        {
+          "hp": 550,
+          "ad": 30,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 45
+        },
+        {
+          "hp": 990,
+          "ad": 45,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 45
+        },
+        {
+          "hp": 1782,
+          "ad": 68,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 45
+        }
+      ]
+    },
+    "DA_Renekton19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/renekton/",
+      "stars": [
+        {
+          "hp": 950,
+          "ad": 50,
+          "attackSpeed": 0.65,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": 60,
+          "mana": 110
+        },
+        {
+          "hp": 1710,
+          "ad": 75,
+          "attackSpeed": 0.65,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": 60,
+          "mana": 110
+        },
+        {
+          "hp": 3078,
+          "ad": 113,
+          "attackSpeed": 0.65,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": 60,
+          "mana": 110
+        }
+      ]
+    },
+    "DA_Samira19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/samira/",
+      "stars": [
+        {
+          "hp": 550,
+          "ad": 42,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 55
+        },
+        {
+          "hp": 990,
+          "ad": 63,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 55
+        },
+        {
+          "hp": 1782,
+          "ad": 95,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 55
+        }
+      ]
+    },
+    "DA_Senna19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/senna/",
+      "stars": [
+        {
+          "hp": 650,
+          "ad": 55,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 20
+        },
+        {
+          "hp": 1170,
+          "ad": 83,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 20
+        },
+        {
+          "hp": 2106,
+          "ad": 124,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 20
+        }
+      ]
+    },
+    "DA_Seraphine19_Indie": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/seraphine/",
+      "stars": [
+        {
+          "hp": 700,
+          "ad": 30,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 50
+        },
+        {
+          "hp": 1260,
+          "ad": 45,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 50
+        },
+        {
+          "hp": 2268,
+          "ad": 68,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 50
+        }
+      ]
+    },
+    "DA_Sett19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/sett/",
+      "stars": [
+        {
+          "hp": 700,
+          "ad": 45,
+          "attackSpeed": 0.6,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 1,
+          "startingMana": 30,
+          "mana": 90
+        },
+        {
+          "hp": 1260,
+          "ad": 68,
+          "attackSpeed": 0.6,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 1,
+          "startingMana": 30,
+          "mana": 90
+        },
+        {
+          "hp": 2268,
+          "ad": 101,
+          "attackSpeed": 0.6,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 1,
+          "startingMana": 30,
+          "mana": 90
+        }
+      ]
+    },
+    "DA_Shyvana19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/shyvana/",
+      "stars": [
+        {
+          "hp": 1000,
+          "ad": 55,
+          "attackSpeed": 0.65,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 100
+        },
+        {
+          "hp": 1800,
+          "ad": 83,
+          "attackSpeed": 0.65,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 100
+        },
+        {
+          "hp": 3240,
+          "ad": 124,
+          "attackSpeed": 0.65,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 100
+        }
+      ],
+      "healthSource": "https://tftalphasim.com/en/database"
+    },
+    "DA_Smeech19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/smeech/",
+      "stars": [
+        {
+          "hp": 1300,
+          "ad": 70,
+          "attackSpeed": 0.9,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 4
+        },
+        {
+          "hp": 2340,
+          "ad": 105,
+          "attackSpeed": 0.9,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 4
+        },
+        {
+          "hp": 4212,
+          "ad": 158,
+          "attackSpeed": 0.9,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 4
+        }
+      ]
+    },
+    "DA_Sona19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/sona/",
+      "stars": [
+        {
+          "hp": 1000,
+          "ad": 0,
+          "attackSpeed": 0.8,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 10,
+          "startingMana": 0,
+          "mana": 220
+        },
+        {
+          "hp": 1800,
+          "ad": 0,
+          "attackSpeed": 0.8,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 10,
+          "startingMana": 0,
+          "mana": 220
+        },
+        {
+          "hp": 3240,
+          "ad": 0,
+          "attackSpeed": 0.8,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 10,
+          "startingMana": 0,
+          "mana": 220
+        }
+      ],
+      "healthSource": "https://tftalphasim.com/en/database"
+    },
+    "DA_Swain19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/swain/",
+      "stars": [
+        {
+          "hp": 1100,
+          "ad": 40,
+          "attackSpeed": 0.6,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 70,
+          "mana": 120
+        },
+        {
+          "hp": 1980,
+          "ad": 60,
+          "attackSpeed": 0.6,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 70,
+          "mana": 120
+        },
+        {
+          "hp": 3564,
+          "ad": 90,
+          "attackSpeed": 0.6,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 70,
+          "mana": 120
+        }
+      ]
+    },
+    "DA_Syndra19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/syndra/",
+      "stars": [
+        {
+          "hp": 650,
+          "ad": 30,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 30
+        },
+        {
+          "hp": 1170,
+          "ad": 45,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 30
+        },
+        {
+          "hp": 2106,
+          "ad": 68,
+          "attackSpeed": 0.75,
+          "armor": 35,
+          "magicResist": 35,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 30
+        }
+      ]
+    },
+    "DA_Taliyah19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/taliyah/",
+      "stars": [
+        {
+          "hp": 950,
+          "ad": 30,
+          "attackSpeed": 0.8,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 1710,
+          "ad": 45,
+          "attackSpeed": 0.8,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 3078,
+          "ad": 68,
+          "attackSpeed": 0.8,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 40
+        }
+      ]
+    },
+    "DA_Taric19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/taric/",
+      "stars": [
+        {
+          "hp": 700,
+          "ad": 65,
+          "attackSpeed": 0.65,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": 30,
+          "mana": 90
+        },
+        {
+          "hp": 1260,
+          "ad": 98,
+          "attackSpeed": 0.65,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": 30,
+          "mana": 90
+        },
+        {
+          "hp": 2268,
+          "ad": 146,
+          "attackSpeed": 0.65,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 1,
+          "startingMana": 30,
+          "mana": 90
+        }
+      ]
+    },
+    "DA_Teemo19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/teemo/",
+      "stars": [
+        {
+          "hp": 900,
+          "ad": 55,
+          "attackSpeed": 0.8,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 100
+        },
+        {
+          "hp": 1620,
+          "ad": 83,
+          "attackSpeed": 0.8,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 100
+        },
+        {
+          "hp": 2916,
+          "ad": 124,
+          "attackSpeed": 0.8,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 100
+        }
+      ]
+    },
+    "DA_Thresh19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/thresh/",
+      "stars": [
+        {
+          "hp": 1200,
+          "ad": 50,
+          "attackSpeed": 0.6,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 100
+        },
+        {
+          "hp": 2160,
+          "ad": 75,
+          "attackSpeed": 0.6,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 100
+        },
+        {
+          "hp": 3888,
+          "ad": 113,
+          "attackSpeed": 0.6,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 100
+        }
+      ]
+    },
+    "DA_Tibbers19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/tibbers/",
+      "stars": [
+        {
+          "hp": 1000,
+          "ad": 50,
+          "attackSpeed": 0.65,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 100
+        },
+        {
+          "hp": 1800,
+          "ad": 75,
+          "attackSpeed": 0.65,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 100
+        },
+        {
+          "hp": 3240,
+          "ad": 113,
+          "attackSpeed": 0.65,
+          "armor": 50,
+          "magicResist": 50,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 100
+        }
+      ],
+      "healthSource": "https://tftalphasim.com/en/database"
+    },
+    "DA_Tristana19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/tristana/",
+      "stars": [
+        {
+          "hp": 550,
+          "ad": 45,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 55
+        },
+        {
+          "hp": 990,
+          "ad": 68,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 55
+        },
+        {
+          "hp": 1782,
+          "ad": 101,
+          "attackSpeed": 0.75,
+          "armor": 30,
+          "magicResist": 30,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 55
+        }
+      ]
+    },
+    "DA_TwistedFate19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/twisted-fate/",
+      "stars": [
+        {
+          "hp": 900,
+          "ad": 30,
+          "attackSpeed": 0.8,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 50
+        },
+        {
+          "hp": 1620,
+          "ad": 45,
+          "attackSpeed": 0.8,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 50
+        },
+        {
+          "hp": 2916,
+          "ad": 68,
+          "attackSpeed": 0.8,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 50
+        }
+      ]
+    },
+    "DA_Varus19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/varus/",
+      "stars": [
+        {
+          "hp": 500,
+          "ad": 35,
+          "attackSpeed": 0.7,
+          "armor": 25,
+          "magicResist": 25,
+          "range": 4,
+          "startingMana": 30,
+          "mana": 70
+        },
+        {
+          "hp": 900,
+          "ad": 53,
+          "attackSpeed": 0.7,
+          "armor": 25,
+          "magicResist": 25,
+          "range": 4,
+          "startingMana": 30,
+          "mana": 70
+        },
+        {
+          "hp": 1620,
+          "ad": 79,
+          "attackSpeed": 0.7,
+          "armor": 25,
+          "magicResist": 25,
+          "range": 4,
+          "startingMana": 30,
+          "mana": 70
+        }
+      ]
+    },
+    "DA_Vayne19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/vayne/",
+      "stars": [
+        {
+          "hp": 850,
+          "ad": 62,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 5,
+          "startingMana": 0,
+          "mana": 50
+        },
+        {
+          "hp": 1530,
+          "ad": 93,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 5,
+          "startingMana": 0,
+          "mana": 50
+        },
+        {
+          "hp": 2754,
+          "ad": 140,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 5,
+          "startingMana": 0,
+          "mana": 50
+        }
+      ]
+    },
+    "DA_Vi19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/vi/",
+      "stars": [
+        {
+          "hp": 1200,
+          "ad": 80,
+          "attackSpeed": 0.9,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 50
+        },
+        {
+          "hp": 2160,
+          "ad": 120,
+          "attackSpeed": 0.9,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 50
+        },
+        {
+          "hp": 3888,
+          "ad": 180,
+          "attackSpeed": 0.9,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 50
+        }
+      ]
+    },
+    "DA_Viego19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/viego/",
+      "stars": [
+        {
+          "hp": 850,
+          "ad": 55,
+          "attackSpeed": 0.8,
+          "armor": 55,
+          "magicResist": 55,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 1530,
+          "ad": 83,
+          "attackSpeed": 0.8,
+          "armor": 55,
+          "magicResist": 55,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 2754,
+          "ad": 124,
+          "attackSpeed": 0.8,
+          "armor": 55,
+          "magicResist": 55,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 40
+        }
+      ]
+    },
+    "DA_Vladimir19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/vladimir/",
+      "stars": [
+        {
+          "hp": 1150,
+          "ad": 40,
+          "attackSpeed": 0.75,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 2,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 2070,
+          "ad": 60,
+          "attackSpeed": 0.75,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 2,
+          "startingMana": 0,
+          "mana": 40
+        },
+        {
+          "hp": 3726,
+          "ad": 90,
+          "attackSpeed": 0.75,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 2,
+          "startingMana": 0,
+          "mana": 40
+        }
+      ]
+    },
+    "DA_Wukong19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/wukong/",
+      "stars": [
+        {
+          "hp": 1350,
+          "ad": 60,
+          "attackSpeed": 0.65,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 100
+        },
+        {
+          "hp": 2430,
+          "ad": 90,
+          "attackSpeed": 0.65,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 100
+        },
+        {
+          "hp": 4374,
+          "ad": 135,
+          "attackSpeed": 0.65,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 40,
+          "mana": 100
+        }
+      ]
+    },
+    "DA_Xayah19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/xayah/",
+      "stars": [
+        {
+          "hp": 850,
+          "ad": 55,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 60
+        },
+        {
+          "hp": 1530,
+          "ad": 83,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 60
+        },
+        {
+          "hp": 2754,
+          "ad": 124,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 60
+        }
+      ]
+    },
+    "DA_Yasuo19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/yasuo/",
+      "stars": [
+        {
+          "hp": 1100,
+          "ad": 60,
+          "attackSpeed": 0.85,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 30
+        },
+        {
+          "hp": 1980,
+          "ad": 90,
+          "attackSpeed": 0.85,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 30
+        },
+        {
+          "hp": 3564,
+          "ad": 135,
+          "attackSpeed": 0.85,
+          "armor": 65,
+          "magicResist": 65,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 30
+        }
+      ]
+    },
+    "DA_Yone19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/yone/",
+      "stars": [
+        {
+          "hp": 1150,
+          "ad": 58,
+          "attackSpeed": 0.85,
+          "armor": 70,
+          "magicResist": 70,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 50
+        },
+        {
+          "hp": 2070,
+          "ad": 87,
+          "attackSpeed": 0.85,
+          "armor": 70,
+          "magicResist": 70,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 50
+        },
+        {
+          "hp": 3726,
+          "ad": 131,
+          "attackSpeed": 0.85,
+          "armor": 70,
+          "magicResist": 70,
+          "range": 1,
+          "startingMana": 0,
+          "mana": 50
+        }
+      ]
+    },
+    "DA_Yorick19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/yorick/",
+      "stars": [
+        {
+          "hp": 1300,
+          "ad": 65,
+          "attackSpeed": 0.6,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 50,
+          "mana": 100
+        },
+        {
+          "hp": 2340,
+          "ad": 98,
+          "attackSpeed": 0.6,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 50,
+          "mana": 100
+        },
+        {
+          "hp": 4212,
+          "ad": 146,
+          "attackSpeed": 0.6,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 50,
+          "mana": 100
+        }
+      ]
+    },
+    "DA_Yunara19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/yunara/",
+      "stars": [
+        {
+          "hp": 500,
+          "ad": 50,
+          "attackSpeed": 0.7,
+          "armor": 25,
+          "magicResist": 25,
+          "range": 4,
+          "startingMana": 50,
+          "mana": 80
+        },
+        {
+          "hp": 900,
+          "ad": 75,
+          "attackSpeed": 0.7,
+          "armor": 25,
+          "magicResist": 25,
+          "range": 4,
+          "startingMana": 50,
+          "mana": 80
+        },
+        {
+          "hp": 1620,
+          "ad": 113,
+          "attackSpeed": 0.7,
+          "armor": 25,
+          "magicResist": 25,
+          "range": 4,
+          "startingMana": 50,
+          "mana": 80
+        }
+      ]
+    },
+    "DA_Yuumi19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/yuumi/",
+      "stars": [
+        {
+          "hp": 850,
+          "ad": 30,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 20
+        },
+        {
+          "hp": 1530,
+          "ad": 45,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 20
+        },
+        {
+          "hp": 2754,
+          "ad": 68,
+          "attackSpeed": 0.8,
+          "armor": 40,
+          "magicResist": 40,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 20
+        }
+      ]
+    },
+    "DA_Zac19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/zac/",
+      "stars": [
+        {
+          "hp": 1300,
+          "ad": 65,
+          "attackSpeed": 0.6,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 60,
+          "mana": 110
+        },
+        {
+          "hp": 2340,
+          "ad": 98,
+          "attackSpeed": 0.6,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 60,
+          "mana": 110
+        },
+        {
+          "hp": 4212,
+          "ad": 146,
+          "attackSpeed": 0.6,
+          "armor": 60,
+          "magicResist": 60,
+          "range": 1,
+          "startingMana": 60,
+          "mana": 110
+        }
+      ]
+    },
+    "DA_Zeri19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/zeri/",
+      "stars": [
+        {
+          "hp": 900,
+          "ad": 60,
+          "attackSpeed": 0.8,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 150
+        },
+        {
+          "hp": 1620,
+          "ad": 90,
+          "attackSpeed": 0.8,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 150
+        },
+        {
+          "hp": 2916,
+          "ad": 135,
+          "attackSpeed": 0.8,
+          "armor": 45,
+          "magicResist": 45,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 150
+        }
+      ]
+    },
+    "DA_Ziggs19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/ziggs/",
+      "stars": [
+        {
+          "hp": 500,
+          "ad": 10,
+          "attackSpeed": 0.7,
+          "armor": 25,
+          "magicResist": 25,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 50
+        },
+        {
+          "hp": 900,
+          "ad": 15,
+          "attackSpeed": 0.7,
+          "armor": 25,
+          "magicResist": 25,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 50
+        },
+        {
+          "hp": 1620,
+          "ad": 23,
+          "attackSpeed": 0.7,
+          "armor": 25,
+          "magicResist": 25,
+          "range": 4,
+          "startingMana": 0,
+          "mana": 50
+        }
+      ]
+    },
+    "DA_Zoe19": {
+      "source": "https://www.hexandroll.com/en/champions/set-19/zoe/",
+      "stars": [
+        {
+          "hp": 500,
+          "ad": 30,
+          "attackSpeed": 0.7,
+          "armor": 25,
+          "magicResist": 25,
+          "range": 4,
+          "startingMana": 15,
+          "mana": 90
+        },
+        {
+          "hp": 900,
+          "ad": 45,
+          "attackSpeed": 0.7,
+          "armor": 25,
+          "magicResist": 25,
+          "range": 4,
+          "startingMana": 15,
+          "mana": 90
+        },
+        {
+          "hp": 1620,
+          "ad": 68,
+          "attackSpeed": 0.7,
+          "armor": 25,
+          "magicResist": 25,
+          "range": 4,
+          "startingMana": 15,
+          "mana": 90
+        }
+      ]
+    }
+  },
+  "healthOverridesSource": "https://tftalphasim.com/en/database"
+}

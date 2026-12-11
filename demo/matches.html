@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>战绩查看器</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./stats.css">
+</head>
+<body data-page="matches">
+<header class="masthead">
+  <div class="brand"><h1>战绩查看器</h1><p>八席 DQN · 本地归档</p></div>
+  <nav class="stats-nav" aria-label="统计页面"><a class="nav-link" href="./stats.html">选手统计</a><a class="nav-link" href="./rankings.html">大数据统计</a><a class="nav-link" href="./matches.html" aria-current="page">战绩查看器</a><a class="nav-link" href="./">返回模拟器</a></nav>
+</header>
+<main class="stats-main">
+  <section class="panel stats-controls" aria-label="筛选">
+    <label>补丁 <select id="patch"></select></label>
+    <label>模型 <select id="model"></select></label>
+    <label>训练批次 <select id="run"></select></label>
+    <label>选手 <select id="match-player"></select></label>
+    <label>查找对局 <input id="match-search" type="search" placeholder="对局种子或归档 ID"></label>
+    <button id="refresh" type="button">刷新数据</button>
+    <p id="stats-status" role="status">正在读取本地归档…</p>
+  </section>
+  <div class="stats-detail">
+    <section class="panel"><div class="section-head"><h2>归档对局</h2><label>页码 <select id="page"></select></label></div><div id="matches"></div></section>
+    <section class="panel" id="details"><div class="section-head"><h2 id="match-title">对局明细</h2><a id="match-json" class="nav-link" hidden>原始 JSON</a></div>
+      <p id="match-status" role="status">请选择一局</p>
+      <div id="match-content" hidden>
+        <h3 id="final-standings-title" class="final-standings-label">整局最终排名</h3>
+        <div class="table-scroll"><table aria-labelledby="final-standings-title">
+          <thead><tr><th scope="col">排名</th><th scope="col">选手</th><th scope="col">最终上阵阵容</th><th scope="col">淘汰 / 存活回合</th></tr></thead>
+          <tbody id="placements"></tbody>
+        </table></div>
+        <div class="detail-controls"><label>战斗回合 <select id="round-select"></select></label><label>下方选手 <select id="board-select"></select></label></div>
+        <div class="table-scroll"><table><caption id="round-caption"></caption><thead><tr><th>选手</th><th>对手</th><th>结果</th><th>上阵</th><th>血量</th><th>战前评分</th></tr></thead><tbody id="round-results"></tbody></table></div>
+        <div id="opponent-lineup" class="duel-side duel-opponent"></div>
+        <div id="preview-board" class="hex-board duel-board" aria-label="双方战前棋盘，对手在上，选中选手在下"></div>
+        <div id="preview-lineup" class="duel-side duel-selected"></div>
+        <p id="duel-note" class="muted" role="status"></p>
+      </div>
+    </section>
+  </div>
+</main>
+<script type="module" src="./stats.mjs"></script>
+</body>
+</html>
